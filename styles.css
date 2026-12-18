@@ -490,3 +490,11 @@ h2 em, h1 em { font-style: normal; color: var(--accent); }
   .brand { padding: .4rem 0; }
   .wa-float { width: 56px; height: 56px; right: 16px; bottom: 16px; }
 }
+
+/* tagline under brand name */
+.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-tag { font-family: var(--body); font-weight: 500; font-size: .72rem; letter-spacing: .01em; color: var(--ink-soft); margin-top: .1rem; }
+.nav:not(.is-solid) .brand-tag { color: rgba(255,255,255,.85); }
+@media (max-width: 380px) { .brand-tag { font-size: .66rem; } }
+.brand-tag { white-space: nowrap; }
+@media (max-width: 560px) { .brand-tag { font-size: .64rem; letter-spacing: 0; } .brand { font-size: 1.05rem; } }
