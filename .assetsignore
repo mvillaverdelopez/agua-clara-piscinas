@@ -1,0 +1,6 @@
+.git/
+.git
+wrangler.jsonc
+.assetsignore
+.htaccess
+.nojekyll

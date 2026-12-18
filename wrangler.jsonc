@@ -1,0 +1,9 @@
+{
+  // Configuración para publicar en Cloudflare (sitio estático, sin build)
+  "name": "agua-clara-piscinas",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
